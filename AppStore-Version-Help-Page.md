@@ -39,6 +39,7 @@ It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolution
  - [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe)
  - [waifu2x-new](https://github.com/chungexcy/waifu2x-new)
 ## UI
+ - Designed by [HansWanglin](https://github.com/Hanswanglin)
  - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
 ## Images
