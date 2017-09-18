@@ -1,0 +1,46 @@
+**Thanks for using AppStore version of waifu2x-ios!**
+
+# How to use
+## Step 1
+Choose the style of the image that you would like to process. Swipe to change, tap to confirm.
+
+![main](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/main.png)
+
+## Step 2
+Pick an image from your photo library.
+
+**Notice: If you pick an image which is saved by 3rd party applications (eg. Twitter, Wechat, etc.), it is likely to result in glitched images. The good news is that images from [Pixiv](https://www.pixiv.net/) mobile app works perfectly with this app.** The reason remains unknown. If you want to help, please clone this repo and manually install it on your device.
+
+## Step 3
+Set the models that you like to run.
+
+![setup](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/setup.png)
+
+Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180)
+
+## Step 4
+Wait for it to complete.
+
+![process](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/process.png)
+
+**If you scale a large image on device with insufficient RAM (eg. 3000*3000 image on an iPhone 6s), it would result in an image with wrong size or even crash of the application.**
+
+## Step 5
+After all processes are completed, you should manually save the resulting image to your photo library (just by tapping 'Save to gallery').
+
+![complete](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/finish.png)
+
+# Principles
+It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolutional_neural_network) to process blocks of image data. The models are running on [Core ML](https://developer.apple.com/documentation/coreml). For more details, please refer to [waifu2x](https://github.com/nagadomi/waifu2x).
+
+# Credits
+## Models
+ - [waifu2x](https://github.com/nagadomi/waifu2x)
+ - [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe)
+ - [waifu2x-new](https://github.com/chungexcy/waifu2x-new)
+## UI
+ - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
+ - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
+## Images
+ - [Pixiv](https://www.pixiv.net/)
+ - [Pixabay](https://pixabay.com/)
