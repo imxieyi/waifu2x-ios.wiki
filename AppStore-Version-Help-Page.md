@@ -16,7 +16,7 @@ Set the models that you like to run.
 
 ![setup](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/setup.png)
 
-Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180)
+Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049)
 
 ## Step 4
 Wait for it to complete.
