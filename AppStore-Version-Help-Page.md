@@ -43,5 +43,6 @@ It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolution
  - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
 ## Images
+ - App icon background from [Pixiv - Capura.L](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=47584909)
  - [Pixiv](https://www.pixiv.net/)
  - [Pixabay](https://pixabay.com/)
