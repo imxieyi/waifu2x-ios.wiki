@@ -6,6 +6,8 @@ Choose the style of the image that you would like to process. Swipe to change, t
 
 ![main](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/main.png)
 
+Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049)
+
 ## Step 2
 Pick an image from your photo library.
 
@@ -16,7 +18,7 @@ Set the models that you like to run.
 
 ![setup](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/setup.png)
 
-Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049)
+Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180)
 
 ## Step 4
 Wait for it to complete.
