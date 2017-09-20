@@ -1,5 +1,7 @@
 **Thanks for using AppStore version of waifu2x-ios!**
 
+**WARNING: Please do not try to upscale photos taken by your device since they are always too large for mobile devices to process! If you still want to do that, it will crash the application.**
+
 # How to use
 ## Step 1
 Choose the style of the image that you would like to process. Swipe to change, tap to confirm.
@@ -34,6 +36,9 @@ After all processes are completed, you should manually save the resulting image 
 
 # Principles
 It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolutional_neural_network) to process blocks of image data. The models are running on [Core ML](https://developer.apple.com/documentation/coreml). For more details, please refer to [waifu2x](https://github.com/nagadomi/waifu2x).
+
+# About tip
+I have paid $99 for the developer account. It is not a small amount for an undergraduate student in China. So I added the in-app purchase function. Whether to give or not is fully up to you. Once I earn enough money to cover my developer account fee, I will remove IAP from this app.
 
 # Credits
 ## Models
