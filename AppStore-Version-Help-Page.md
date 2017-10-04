@@ -13,7 +13,9 @@ Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=608
 ## Step 2
 Pick an image from your photo library.
 
-**Notice: If you pick an image which is saved by 3rd party applications (eg. Twitter, Wechat, etc.), it is likely to result in glitched images. The good news is that images from [Pixiv](https://www.pixiv.net/) mobile app works perfectly with this app.** The reason remains unknown. If you want to help, please clone this repo and manually install it on your device.
+**Notice: If you pick an image which is saved by 3rd party applications (eg. Twitter, Wechat, etc.), it is likely to result in glitched images. The good news is that images from [Pixiv](https://www.pixiv.net/) mobile app works perfectly with this app.** ~~The reason remains unknown.~~ If you want to help, please clone this repo and manually install it on your device.
+
+**Update in App Store version 1.1:** I added a optional workaround for the issue above. Enable it only if you get glitched image.
 
 ## Step 3
 Set the models that you like to run.
