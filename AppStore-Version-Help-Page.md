@@ -1,6 +1,6 @@
-**Thanks for using AppStore version of waifu2x-ios!**
+**Thanks for downloading waifu2x-ios from App Store!**
 
-**WARNING: Please do not try to upscale photos taken by your device since they are always too large for mobile devices to process! If you still want to do that, it will crash the application.**
+**WARNING: Please do not try to upscale photos taken by your device since they are always too large for mobile devices to process! If you still want to do that, it will likely to crash the application.**
 
 # How to use
 ## Step 1
@@ -39,8 +39,10 @@ After all processes are completed, you should manually save the resulting image 
 # Principles
 It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolutional_neural_network) to process blocks of image data. The models are running on [Core ML](https://developer.apple.com/documentation/coreml). For more details, please refer to [waifu2x](https://github.com/nagadomi/waifu2x).
 
-# About tip
-I have paid $99 for the developer account. It is not a small amount for an undergraduate student in China. So I added the in-app purchase function. Whether to give or not is fully up to you. Once I earn enough money to cover my developer account fee, I will remove IAP from this app.
+# ~~About tip~~
+~~I have paid $99 for the developer account. It is not a small amount for an undergraduate student in China. So I added the in-app purchase function. Whether to give or not is fully up to you. Once I earn enough money to cover my developer account fee, I will remove IAP from this app.~~
+
+**UPDATE in v1.2:** Since I only got $0.4 from this app, I removed IAP function in v1.2. **I will never add advertisements to this app. So if you find this app useful, please leave a 5-star review on App Store, thanks!**
 
 # Credits
 ## Models
@@ -51,6 +53,7 @@ I have paid $99 for the developer account. It is not a small amount for an under
  - Designed by [HansWanglin](https://github.com/Hanswanglin)
  - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
+ - [Whisper](https://github.com/hyperoslo/Whisper)
 ## Images
  - App icon background from [Pixiv - Capura.L](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=47584909)
  - [Pixiv](https://www.pixiv.net/)
