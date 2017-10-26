@@ -12,7 +12,7 @@ Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=608
 
 **UPDATE in v1.3:** Since this version, you can directly choose style with 3D Touch on home screen.
 
-<img src="https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/3dtouch.jpg" height="30%" width="30%">
+<img src="https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/3dtouch.jpg" height="50%" width="50%">
 
 ## Step 2
 Pick an image from your photo library.
@@ -58,6 +58,7 @@ It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolution
  - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
  - [Whisper](https://github.com/hyperoslo/Whisper)
+ - [Iconfont](http://iconfont.cn/)
 ## Images
  - App icon background from [Pixiv - Capura.L](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=47584909)
  - [Pixiv](https://www.pixiv.net/)
