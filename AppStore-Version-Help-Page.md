@@ -1,6 +1,6 @@
 **Thanks for downloading waifu2x-ios from App Store!**
 
-**WARNING: Please do not try to upscale photos taken by your device since they are always too large for mobile devices to process! If you still want to do that, it will likely to crash the application.**
+**WARNING: DO NOT try to upscale photos taken by your device since they are always too large for mobile devices to process! If you still want to do that, it will likely to crash the application.**
 
 # How to use
 ## Step 1
@@ -9,6 +9,10 @@ Choose the style of the image that you would like to process. Swipe to change, t
 ![main](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/main.png)
 
 Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049)
+
+**UPDATE in v1.3:** Since this version, you can directly choose style with 3D Touch on home screen.
+
+![3D Touch](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/3dtouch.jpg)
 
 ## Step 2
 Pick an image from your photo library.
