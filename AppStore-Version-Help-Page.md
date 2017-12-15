@@ -32,6 +32,9 @@ After all processes are completed, you should manually save the resulting image 
 
 ![complete](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/finish.png)
 
+# Output Formats
+By default output images are in `PNG` format. You can change it to `JPEG` in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality.
+
 # Principles
 It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolutional_neural_network) to process blocks of image data. The models are running on [Core ML](https://developer.apple.com/documentation/coreml). For more details, please refer to [waifu2x](https://github.com/nagadomi/waifu2x).
 
