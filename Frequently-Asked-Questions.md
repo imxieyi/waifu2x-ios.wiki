@@ -12,3 +12,6 @@ It is **not meaningful** to upscale an image to such large scales. I recommend y
 
 ### The resulting image in album looks low in resolution.
 Wait a moment. It takes time for `Photos` app to load large images.
+
+### I want to process multiple images at one time.
+This app is not intended for heavy use. It works best if you just want to make a wallpaper look better on your device.
