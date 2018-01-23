@@ -55,6 +55,7 @@ If you find a bug or have an idea of improvement, you can use one of the followi
  - [waifu2x-new](https://github.com/chungexcy/waifu2x-new)
 ## UI
  - Designed by [HansWanglin](https://github.com/Hanswanglin) and me
+ - Japanese translation by [plasmas](https://github.com/plasmas)
  - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
  - [Whisper](https://github.com/hyperoslo/Whisper)
