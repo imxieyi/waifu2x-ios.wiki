@@ -4,13 +4,9 @@
 ## Step 1
 Choose the style of the image that you would like to process. Swipe to change, tap to confirm.
 
-![main](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/main.png)
+![main](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/main.jpeg)
 
 Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=60888049)
-
-You can also directly choose style with 3D Touch on home screen.
-
-<img src="https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/3dtouch.jpg" height="50%" width="50%">
 
 ## Step 2
 Pick an image from your photo library.
@@ -18,28 +14,42 @@ Pick an image from your photo library.
 ## Step 3
 Set the parameters of model that you like to run.
 
-![setup](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/setup.png)
+![setup](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/setup.jpeg)
 
 Image source: [https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=49017180)
 
 ## Step 4
-Wait for it to complete.
+Wait for it to complete. Since v2.3, you can manually interrupt the process.
 
-![process](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/process.png)
+![process](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/process.jpeg)
 
 ## Step 5
-After all processes are completed, you should manually save the resulting image to your photo library (just by tapping 'Save to gallery').
+After all processes are completed, you should manually save the resulting image to your photo library (just by tapping 'Save to gallery'). You can also tap `Action` to invoke system share menu.
 
-![complete](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/finish.png)
+![complete](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/finish.jpeg)
 
 # Output Formats
 By default output images are in `PNG` format. You can change it to `JPEG` in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality.
+
+# Transparency Support
+Alpha channel on transparent images is scaled using [Bicubic interpolation](https://en.wikipedia.org/wiki/Bicubic_interpolation). By default it is done on GPU. However, if the image is too large for your device to process (generally more than 8192px), it automatically falls back to CPU instead. In this way, please wait patiently since it's much slower on CPU.
+
+# About Metal
+[Metal](https://developer.apple.com/metal/) is used to do some acceleration. Every image should be expanded by 7px before being processed. By default it is done on CPU. You can manually enable the option in `Preferences` to speed it up on GPU.
+
+# Drag & Drop Support on iPad
+Drop support:
+![drop_main](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/drop_main.jpeg)
+![drop_side](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/drop_side.jpg)
+
+Drag support:
+![drag](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/drag.jpeg)
 
 # Principles
 It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolutional_neural_network) to process blocks of image data. The models are running on [Core ML](https://developer.apple.com/documentation/coreml). For more details, please refer to [waifu2x](https://github.com/nagadomi/waifu2x).
 
 # About tip
-This app is free without advertisements. The code of core function is open-source. If you feel this app useful, please consider giving me a cup of coffee using in-app purchase!
+This app is free to use without advertisements. The code of core function is open-source. If you feel this app useful, please consider giving me a cup of coffee using in-app purchase!
 
 # Reporting problems
 **Read [FAQ](https://github.com/imxieyi/waifu2x-ios/wiki/Frequently-Asked-Questions) before you want to report a problem.**
@@ -59,6 +69,7 @@ If you find a bug or have an idea of improvement, you can use one of the followi
  - [M13Checkbox](https://github.com/Marxon13/M13Checkbox)
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
  - [Whisper](https://github.com/hyperoslo/Whisper)
+ - [CrashEye](https://github.com/zixun/CrashEye)
  - [Iconfont](http://iconfont.cn/)
 ## Images
  - App icon background from [Pixiv - Capura.L](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=47584909)
