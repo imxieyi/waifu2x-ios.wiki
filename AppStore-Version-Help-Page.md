@@ -29,7 +29,7 @@ After all processes are completed, you should manually save the resulting image 
 ![complete](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/finish.jpeg)
 
 # Output Formats
-By default output images are in `PNG` format. You can change it to `JPEG` in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality.
+By default output images are in `PNG` format. You can change it to `JPEG` in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality. **If the image contains transparency information, it will always be saved in `PNG` format.**
 
 # Transparency Support
 Alpha channel on transparent images is scaled using [Bicubic interpolation](https://en.wikipedia.org/wiki/Bicubic_interpolation). By default it is done on GPU. However, if the image is too large for your device to process (generally more than 8192px), it automatically falls back to CPU instead. In this way, please wait patiently since it's much slower on CPU.
