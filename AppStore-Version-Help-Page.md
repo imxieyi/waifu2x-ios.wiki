@@ -52,7 +52,7 @@ It uses [Convolutional Neural Network](https://en.wikipedia.org/wiki/Convolution
 This app is free to use without advertisements. The code of core function is open-source. If you feel this app useful, please consider giving me a cup of coffee using in-app purchase!
 
 # Reporting problems
-**Read [FAQ](https://github.com/imxieyi/waifu2x-ios/wiki/Frequently-Asked-Questions) before you want to report a problem.**
+**Read [FAQ](https://github.com/imxieyi/waifu2x-ios/wiki/Frequently-Asked-Questions) and [Feature Requests and Bug Reports](https://github.com/imxieyi/waifu2x-ios/wiki/Feature-Requests-and-Bug-Reports) before you want to report a problem.**
 If you find a bug or have an idea of improvement, you can use one of the following ways to report it:
 1. Shake to feedback in the app (you should manually enable it in the drop-down menu).
 2. Create an issue in this repository.
