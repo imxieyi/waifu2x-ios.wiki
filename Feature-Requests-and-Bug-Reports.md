@@ -11,7 +11,7 @@
 
 ## Feature Requests
 - 💚 `I6` Share menu for output image
-- 💙 `I7` Enter target size
+- 💙 `I7` `A` Enter target size
 - 💙 `I9` `G` Bulk processing
 - 💚 `A` Transparency support
 - 💙 `I10` Auto save
