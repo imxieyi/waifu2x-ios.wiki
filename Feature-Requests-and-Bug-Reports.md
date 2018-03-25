@@ -20,6 +20,7 @@
 - 💙 `I16` Slide over on iPad
 - 💚 `I17` Preview for comparison
 - 💙 `I20` Show icon in image share menu for quick launch
+- 💙 `I24` Photo editing extension
 
 ## Bug Reports
 - 💚 `I8` `A` Broken image on DCI-P3 screenshots
