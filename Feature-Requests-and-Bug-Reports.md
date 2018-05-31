@@ -25,4 +25,5 @@
 ## Bug Reports
 - 💚 `I8` `A` Broken image on DCI-P3 screenshots
 - 💚 `E` Crash after selecting image with size smaller than 142px
-- 💙 `E` Crash because of deleted temp file
+- 💚 `E` Crash after returning to main view before saving is completed
+- 💚 `E` Crash because of auto sleep
