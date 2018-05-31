@@ -8,7 +8,7 @@ It is **not meaningful** to upscale an image to such large scales. I recommend y
 
 ### The process finished but I couldn't save the image to album.
 1. Check if this app have permission to save images.
-2. The resulting image is too large to save in PNG format (might be fixed by adding JPEG option in the future).
+2. The resulting image is too large to save in PNG format (try JPEG format).
 
 ### The resulting image in album looks low in resolution.
 Wait a moment. It takes time for `Photos` app to load large images.
