@@ -13,6 +13,7 @@ Pick an image from your photo library.
 
 ## Step 3
 Set the parameters of model that you like to run.
+**It is not recommended continuing if it warns about memory shortage.**
 
 ![setup](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/setup.jpeg)
 
@@ -70,6 +71,7 @@ If you find a bug or have an idea of improvement, you can use one of the followi
  - [UICircularProgressRing](https://github.com/luispadron/UICircularProgressRing)
  - [Whisper](https://github.com/hyperoslo/Whisper)
  - [CrashEye](https://github.com/zixun/CrashEye)
+ - [OpenCC](https://github.com/BYVoid/OpenCC)
  - [Iconfont](http://iconfont.cn/)
 ## Images
  - App icon background from [Pixiv - Capura.L](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=47584909)
