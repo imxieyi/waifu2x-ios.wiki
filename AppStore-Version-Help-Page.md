@@ -55,9 +55,10 @@ This app is free to use without advertisements. The code of core function is ope
 # Reporting problems
 **Read [FAQ](https://github.com/imxieyi/waifu2x-ios/wiki/Frequently-Asked-Questions) and [Feature Requests and Bug Reports](https://github.com/imxieyi/waifu2x-ios/wiki/Feature-Requests-and-Bug-Reports) before you want to report a problem.**
 If you find a bug or have an idea of improvement, you can use one of the following ways to report it:
-1. Send feedback mail in **About**.
-2. Create an issue in this repository.
-3. **(Not recommended)** Leave a review on App Store.
+1. If the app crashes, you can enable crash report in **Preferences**. It will automatically upload crash reports once you restart the app after crashing.
+2. Send feedback mail in **About**.
+3. Create an issue in this repository.
+4. **(Not recommended)** Leave a review on App Store.
 
 # Credits
 ## Models
