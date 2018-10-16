@@ -1,5 +1,8 @@
 **Thanks for downloading waifu2x-ios from App Store!**
 
+# Important note for iPhone XS/XS Max/XR users
+Due to incompatibility issue with the new neural engine on A12 chip, please enable **CPU Only** in **Preferences*.
+
 # How to use
 ## Step 1
 Tap to choose the style of the image that you would like to process. Tap "Batch Mode" to process multiple images in a row.
