@@ -24,8 +24,17 @@ With this option enabled the GPU command queue will hold two command buffers at 
 
 ## Core ML
 
-Legacy backend based on [Core ML][4]. It has better compatibility especially on older devices.
+Legacy backend based on [Core ML][4]. It has better compatibility especially with older devices.
+
+### Disable Metal on Alpha
+
+Alpha channel is processed separately in Core ML mode since it is pretty tricky to add custom computing kernels in Core ML. By default this process is done on GPU. However if this doesn't work on your device, you should enable this option and run this process on CPU instead, which is extremely slow. If the image is too large to allocate GPU buffer, it will automatically fall back to CPU mode.
+
+## CPU Only
+
+There are reports that Core ML produces weird results on A12/A12X Bionic chips, see [#8][4] for more information. This option is a workaround for such issue.
 
 [1]: https://developer.apple.com/documentation/metalperformanceshaders
 [2]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/singlebuffer.svg
 [3]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/doublebuffer.svg
+[4]: https://github.com/imxieyi/waifu2x-ios/issues/8
