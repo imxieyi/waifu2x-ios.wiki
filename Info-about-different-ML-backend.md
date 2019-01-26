@@ -33,7 +33,7 @@ With this option enabled the GPU command queue will hold two command buffers at 
 |256      |Double|31.1   |1.07      |
 |384      |Double|29.1   |1.07      |
 
-\* Memory usage represents peak usage of the whole app.
+\* Memory usage represents peak usage of the whole app. It also includes memory used by GPU.
 
 Device: iPad Pro 10.5 (A10X)
 
