@@ -22,6 +22,24 @@ With this option enabled the GPU command queue will hold two command buffers at 
 
 ![Double buffer][3]
 
+### Benchmarks
+
+|Crop Size|Buffer|Time(s)|Memory(GB)|
+|---------|------|-------|----------|
+|128      |Single|34.1   |0.43      |
+|256      |Single|32.9   |0.77      |
+|384      |Single|29.9   |0.70      |
+|128      |Double|32.2   |0.54      |
+|256      |Double|31.1   |1.07      |
+|384      |Double|29.1   |1.07      |
+
+\* Memory usage represents peak usage of the whole app.
+
+Device: iPad Pro 10.5 (A10X)
+
+Image size: `3000*3328`
+Model: `up_anime_noise2_scale2x_model`
+
 ## Core ML
 
 Legacy backend based on [Core ML][4]. It has better compatibility especially with older devices.
