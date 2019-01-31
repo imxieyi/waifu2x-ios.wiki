@@ -2,7 +2,7 @@
 
 ## MPSCNN
 
-New default backend since v3.3. It is implemented in [Metal Performance Shaders][1] without Core ML. It has significantly better performance compared with original Core ML implementation. However it doesn't support devices with CPU older than A8 (iPhone 6/6 Plus).
+New default backend since v3.3. It is implemented in [Metal Performance Shaders][1] without Core ML. It has significantly better performance compared with original Core ML implementation. However it doesn't support devices with CPU older than A8 (iPhone 6/6 Plus). **It is only compatible with iOS 12 and later.**
 
 ### Crop Size
 
