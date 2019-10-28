@@ -37,6 +37,9 @@ After all processes are completed, you can manually save resulting images to you
 # Output Formats
 By default output images are in `PNG` format. You can change it to `JPEG` in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality. **`JPEG` format is not capable of saving transparency information.**
 
+# URL Scheme
+You can use `waifu2x://` to launch this app in other applications (e.g. Shortcuts).
+
 # Transparency Support
 Alpha channel on transparent images is scaled using [Bicubic interpolation](https://en.wikipedia.org/wiki/Bicubic_interpolation). By default it is done on GPU. However, if the image is too large for your device to process (generally more than 8192px), it automatically falls back to [Core Image](https://developer.apple.com/documentation/coreimage). If it still fails, CPU will be used. In this way, please wait patiently since such algorithm is much slower on the CPU.
 
