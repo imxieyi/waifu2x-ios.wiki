@@ -35,7 +35,7 @@ It is **NOT RECOMMENDED** to continue if you receive warning about memory. All p
 After all processes are completed, you can manually save resulting images to your photo library (just by tapping 'Save to gallery'). You can also tap `Action` to invoke system share menu, from which you can export resulting images to files. From `Preview` you can compare results and view more details of the images.
 
 # Output Formats
-By default output images are in `PNG` format. You can change it to `JPEG` in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality. **`JPEG` format is not capable of saving transparency information.**
+By default output images are in `PNG` format. You can change it to `JPEG` or `HEIF`(from v3.4.1) in `Preferences`. Please note that `JPEG` format saves a lot of space (about 90%) at the cost of image quality. `HEIF` saves even more space. **`JPEG` format is not capable of saving transparency information.** Image quality setting for `HEIF` is only applicable if you export to files. If you save `HEIF` to the album, iOS will further compress it internally.
 
 # URL Scheme
 You can use `waifu2x://` to launch this app in other applications (e.g. Shortcuts).
