@@ -37,7 +37,7 @@ No. I made [CoreML-MPS](https://github.com/imxieyi/CoreML-MPS) into an "abstract
 
 **How did you convert the models?**
 
-Core ML is missing some features used in CUnet model. So that you just cannot convert the original caffe model directly to Core ML. Another issue is that both Core ML and MPSCNN uses 32-bit RGBA between layers. For SRCNN it is fine. But CUnet contains too many layers. The cumulated error is terrible and generates the result totally unusable. What I did is just exporting weights from caffe model and build the graph in MPSCNN by hand (very tedious). In this way I can make sure the model is running at the highest precision possible.
+Core ML is missing some features used in CUnet model. So that you just cannot convert the original caffe model directly to Core ML. Another issue is that both Core ML and MPSCNN use 32-bit RGBA between layers. For SRCNN it is fine. But CUnet contains too many layers. The cumulated error is terrible and generates the result totally unusable. What I did is just exporting weights from caffe model and build the graph in MPSCNN by hand (very tedious). In this way I can make sure the model is running at the highest precision possible.
 
 **Will there be more models in the future?**
 
