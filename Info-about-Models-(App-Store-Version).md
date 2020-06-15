@@ -5,12 +5,13 @@ Have a try using [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/relea
 
 ||SRCNN|CUnet|
 |---|---|---|
-|PSNR (this app)|39.446|41.154|
+|PSNR (Core ML)|39.205|N/A|
+|PSNR (MPSCNN)|39.446|41.154|
 |PSNR (waifu2x-caffe)|39.637|41.152|
 
 **PSNR:** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
 
-*Averaged on 91 anime-style illustrations, scaled to 2x. In this app both models are run on MPSCNN.
+*Averaged on 91 anime-style illustrations, scaled to 2x.
 
 # Introduction
 ## SRCNN
