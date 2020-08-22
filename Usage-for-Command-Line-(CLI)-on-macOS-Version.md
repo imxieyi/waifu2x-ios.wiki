@@ -18,6 +18,8 @@ Due to [App Sandbox](https://developer.apple.com/documentation/security/app_sand
 
 To grant both read and write access to a directory, please drop the desired directory like below:
 
+**If you cannot perform the drop, please restart the app and try again.**
+
 ![](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/drop_folder_mac.jpg)
 
 Alternatively, you can drop root directory `/` to grant access to everything:
