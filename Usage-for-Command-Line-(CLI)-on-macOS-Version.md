@@ -13,6 +13,21 @@ cd /Applications/waifu2x.app/Contents/MacOS
 ```
 4. If you want to use CLI in other places, please specify full path to the executable (for example `/Applications/waifu2x.app/Contents/MacOS/waifu2x --help`). Alternatively, you can add `/Applications/waifu2x.app/Contents/MacOS` to `PATH`. **Symlink won't work because of [rpath](https://en.wikipedia.org/wiki/Rpath) issues.**
 
+Another choice is to put a launcher script under PATH, for example `/usr/local/bin`:
+
+```bash
+#!/bin/sh
+
+#Edit this line to specify the path to waifu2x.app
+WAIFU2X_APP="/Applications/waifu2x.app"
+
+if [ ! -d "${WAIFU2X_APP}" ] ; then
+	echo "waifu2x.app not found";exit 1;
+fi
+
+"${WAIFU2X_APP}/Contents/MacOS/waifu2x" "$@"
+```
+
 # Grant Permissions
 Due to [App Sandbox](https://developer.apple.com/documentation/security/app_sandbox) which is required for App Store, by default the app does not have access to any files on the disk.
 
