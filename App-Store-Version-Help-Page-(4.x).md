@@ -9,6 +9,7 @@ This app does not need network access to work. However, it uses [Google Firebase
 Generally it is the same as iOS version. There are a few modifications:
 - Photos API on macOS does not provide original version of images. Adding from the album is thus removed.
 - macOS allows writing files directly to user-selected path. Output images are saved to destination instead of temp directory on iOS.
+- macOS version support command line interface (CLI).
 - macOS version is a paid app without additional in app purchases.
 
 ## Report Issues
