@@ -46,3 +46,7 @@ After the permission is granted successfully, it will show a notice:
 ![](https://github.com/imxieyi/waifu2x-ios/raw/master/screenshots/drop_root_successful_mac.jpg)
 
 You can then use the command line normally.
+
+# Additional Notice
+1. Due to sandbox the working directory will not be respected. You need to use absolute path.
+2. Advanced settings (double buffer, crop size, etc.) will be loaded from Preferences. You can configure in the GUI.
