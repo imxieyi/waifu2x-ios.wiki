@@ -11,7 +11,7 @@ Have a try using [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/relea
 
 **PSNR:** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
 
-*Averaged on 91 anime-style illustrations, scaled to 2x.
+*Averaged on 91 anime-style illustrations, scaled to 2x. Downsample method is [PIL.Image.ANTIALIAS](https://pillow.readthedocs.io/en/3.0.0/reference/Image.html#PIL.Image.Image.resize).
 
 # Introduction
 ## SRCNN
