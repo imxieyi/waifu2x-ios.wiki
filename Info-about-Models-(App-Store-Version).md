@@ -39,10 +39,6 @@ SRCNN will always be free. But if you feel like using a slightly better model, p
 
 On App Store server ([link](https://help.apple.com/app-store-connect/#/dev1f52cd4dd?sub=dev456315af2)).
 
-**Will CUnet be open-sourced?**
-
-No. I made [CoreML-MPS](https://github.com/imxieyi/CoreML-MPS) into an "abstract MPSCNN model runner" to support both SRCNN and CUnet with the same engine. So that most of code are exactly the same. The only difference is the creation of ML graph. I don't think it is worth opening the source of how to build CUnet graph on MPSCNN.
-
 **How did you convert the models?**
 
 Core ML is missing some features used by CUnet model. So that you just cannot convert the original caffe model directly to Core ML. Another issue is that Core ML has a ton of internal optimizations. Although it can improve performance, sometimes it will sacrifice precision and worsen the quality of output images. What I did was just exporting weights from caffe model and built the graph in MPSCNN by hand (very tedious). In this way I can make sure the model is running at the highest precision possible.
