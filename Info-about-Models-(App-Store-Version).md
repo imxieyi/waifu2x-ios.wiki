@@ -21,7 +21,7 @@
 |PIL.Image.ANTIALIAS|34.404|40.242|42.004|
 |PIL.Image.BILINEAR|32.881|35.879|36.662|
 
-*Averaged on 213 anime-style illustrations, scaled to 2x. Models are running on macOS version of waifu2x-ios with MPSCNN backend.
+*Averaged on 213 anime-style illustrations, scaled to 2x. Models are run on macOS version of waifu2x-ios with MPSCNN backend.
 
 **[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio):** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
 
