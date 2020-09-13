@@ -12,11 +12,14 @@
 
 ## Different Downsampling Filters
 
-||Box|Catrom|Lanczos|Sinc|PIL.Image.ANTIALIAS|PIL.Image.BILINEAR|
-|---|---|---|---|---|---|---|
-|Bicubic|34.968|34.654|35.288|35.150|34.404|32.881|
-|SRCNN|40.294|39.843|39.815|40.137|40.242|35.879|
-|CUnet|41.745|42.325|41.833|42.279|42.004|36.662|
+|Filter|Bicubic|SRCNN|CUnet|
+|---|---|---|---|
+|Box|34.968|40.294|41.745|
+|Catrom|34.654|39.843|42.325|
+|Lanczos|35.288|39.815|41.833|
+|Sinc|35.150|40.137|42.279|
+|PIL.Image.ANTIALIAS|34.404|40.242|42.004|
+|PIL.Image.BILINEAR|32.881|35.879|36.662|
 
 *Averaged on 213 anime-style illustrations, scaled to 2x. Models are running on macOS version of waifu2x-ios with MPSCNN backend.
 
