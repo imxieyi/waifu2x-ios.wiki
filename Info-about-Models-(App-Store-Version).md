@@ -1,7 +1,6 @@
-# TL;DR
-Have a try using [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/releases).
+# Quality Benchmarks
 
-# Quality Benchmark
+## Comparison with [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/releases)
 
 ||SRCNN|CUnet|
 |---|---|---|
@@ -9,9 +8,21 @@ Have a try using [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/relea
 |PSNR (MPSCNN)|39.446|41.154|
 |PSNR (waifu2x-caffe)|39.637|41.152|
 
-**PSNR:** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
+*Averaged on 91 anime-style illustrations, scaled to 2x. Downsampling method is [PIL.Image.ANTIALIAS](https://pillow.readthedocs.io/en/3.0.0/reference/Image.html#PIL.Image.Image.resize).
 
-*Averaged on 91 anime-style illustrations, scaled to 2x. Downsample method is [PIL.Image.ANTIALIAS](https://pillow.readthedocs.io/en/3.0.0/reference/Image.html#PIL.Image.Image.resize).
+## Different Downsampling Filters
+
+|Filter|Box|Catrom|Lanczos|Sinc|PIL.Image.ANTIALIAS|PIL.Image.BILINEAR|
+|---|---|---|---|---|---|---|
+|Bicubic|34.968|34.654|35.288|35.150|34.404|32.881|
+|SRCNN|40.294|39.843|39.815|40.137|40.242|35.879|
+|CUnet|41.745|42.325|41.833|42.279|42.004|36.662|
+
+*Averaged on 213 anime-style illustrations, scaled to 2x. Models are running on macOS version of waifu2x-ios with MPSCNN backend.
+
+**[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio):** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
+
+In the above benchmarks PSNR is calculated on all channels (RGB).
 
 # Introduction
 ## SRCNN
