@@ -12,7 +12,7 @@
 
 ## Different Downsampling Filters
 
-|Filter|Box|Catrom|Lanczos|Sinc|PIL.Image.ANTIALIAS|PIL.Image.BILINEAR|
+||Box|Catrom|Lanczos|Sinc|PIL.Image.ANTIALIAS|PIL.Image.BILINEAR|
 |---|---|---|---|---|---|---|
 |Bicubic|34.968|34.654|35.288|35.150|34.404|32.881|
 |SRCNN|40.294|39.843|39.815|40.137|40.242|35.879|
