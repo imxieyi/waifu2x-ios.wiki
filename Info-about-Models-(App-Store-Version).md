@@ -20,6 +20,7 @@
 |Sinc|35.150|40.137|42.279|
 |PIL.Image.ANTIALIAS|34.404|40.242|42.004|
 |PIL.Image.BILINEAR|32.881|35.879|36.662|
+|PIL.Image.BICUBIC|34.738|40.311|42.681|
 |[OpenCV LINEAR](https://docs.opencv.org/2.4/modules/imgproc/doc/geometric_transformations.html?highlight=resize#resize)|34.991|40.555|42.006|
 |OpenCV CUBIC|35.959|35.851|36.136|
 
