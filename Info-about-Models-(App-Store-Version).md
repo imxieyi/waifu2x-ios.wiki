@@ -26,6 +26,8 @@
 
 *Averaged on 213 anime-style illustrations, scaled to 2x. Models are run on macOS version of waifu2x-ios with MPSCNN backend.
 
+*Note that different models used in this app were trained with different downsampling filters. Actual performance will vary between different images.
+
 **[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio):** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
 
 In the above benchmarks PSNR is calculated on all channels (RGB).
