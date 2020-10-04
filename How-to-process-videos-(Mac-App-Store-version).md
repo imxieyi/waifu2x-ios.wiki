@@ -6,7 +6,7 @@ The video filter in the app is a bit slower than the one in this repo ([Waifu2xF
 # Usage
 
 ## Arguments
-Use `--raw` to enable video mode. The model type, scale factor and denoise level should also be specified. Please note that Core ML models does not support video processing.
+Use `--raw` to enable video mode. The model type, scale factor and denoise level should also be specified. Please note that Core ML models do not support video processing.
 
 ## Data format
 Frames are in 32-bit RGBA format (alpha channel is ignored but must be provided).
