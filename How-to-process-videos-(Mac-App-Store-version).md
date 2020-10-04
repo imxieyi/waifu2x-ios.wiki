@@ -1,6 +1,8 @@
 # Overview
 The macOS version (App Store) supports video processing via command line (upcoming feature). Input video is provided through [STDIN](https://en.wikipedia.org/wiki/Standard_streams). Result video is written to STDOUT.
 
+To learn about general usage of the command line, please go to [this page](https://github.com/imxieyi/waifu2x-ios/wiki/Usage-for-Command-Line-(CLI)-on-macOS-Version).
+
 The video filter in the app is a bit slower than the one in this repo ([Waifu2xFilter](https://github.com/imxieyi/waifu2x-ios/blob/master/waifu2x-ios/Waifu2xFilter.swift)) but it requires way less video RAM to work.
 
 # Usage
