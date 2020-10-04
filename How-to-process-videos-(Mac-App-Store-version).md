@@ -11,7 +11,7 @@ Use `--raw` to enable video mode. The model type, scale factor and denoise level
 ## Data format
 Frames are in 32-bit RGBA format (alpha channel is ignored but must be provided).
 
-You must specify resolution of input frames through command line arguments `--width` and `--height`. You must also calculate the size of resulting frames and provide it to the downstream program. Frame rate must also be provided if the downstream program is an encoder.
+You must specify the resolution of input frames through command line arguments `--width` and `--height`. You must also calculate the size of resulting frames and provide it to the downstream program. Frame rate must also be provided if the downstream program is an encoder.
 
 ## Example
 For example, to use `ffmpeg` to do both encoding and decoding, you can pipe two `ffmpeg` instances (decoder and encoder) with this app:
