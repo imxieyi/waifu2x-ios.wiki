@@ -18,4 +18,3 @@ SwiftUI is a new framework, thus it is not as stable as UIKit. So there are a lo
 ## Known Issues in SwiftUI
 - Sometimes the image cell will disappear on iPad. This will happen more frequently on iOS 13.2-13.3. If this happens, please rotate the screen and the image should appear again.
 - Sometimes the height of some rows will be wrong, resulting in cell overlap. On iPad this can also be solved by rotating screen. On iPhone there is currently no solution, but it won't happen as frequent as iPad.
-- On iOS 14 beta 4 after adding images the screen is still blank.
