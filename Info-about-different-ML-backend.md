@@ -1,8 +1,11 @@
-**NOTICE: This page is not intended for average users. Please leave settings unchanged if you don't understand topics below.**
+## TL;DR
+If your device does not contain ANE (Apple Neural Engine), always use MPSCNN. To learn if your device contains ANE, please click [here](https://github.com/hollance/neural-engine/blob/master/docs/supported-devices.md).
 
-## MPSCNN
+If your device contains ANE, use Core ML if you cannot see the difference of output images from MPSCNN and Core ML.
 
-New default backend since v3.3. It is implemented in [Metal Performance Shaders][1] without Core ML. It has significantly better performance compared with original Core ML implementation. However it doesn't support devices with CPU older than A8 (iPhone 6/6 Plus). **It is only compatible with iOS 12 and later.**
+## [MPSCNN](https://developer.apple.com/documentation/metalperformanceshaders/convolutional_neural_network_kernels)
+
+MPSCNN runs purely on GPU. In this app it uses FP32 to store intermediate results. Output images are identical to [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe).
 
 ### Crop Size
 
@@ -40,17 +43,17 @@ Device: iPad Pro 10.5 (A10X)
 Image size: `3000*3328`
 Model: `up_anime_noise2_scale2x_model`
 
-## Core ML
+## [Core ML][4]
 
-Legacy backend based on [Core ML][4]. It has better compatibility especially with older devices.
+Core ML automatically decides which device to run neural networks on. It always uses FP16 to store intermediate results. As a result the quality of output images is slightly worse. But it is significantly faster on devices with ANE.
 
-### Disable Metal on Alpha
+### Engine
 
-Alpha channel is processed separately in Core ML mode since it is pretty tricky to add custom computing kernels in Core ML. By default this process is done on GPU. However if this doesn't work on your device, you should enable this option and run this process on CPU instead, which is extremely slow. If the image is too large to allocate GPU buffer, it will automatically fall back to CPU mode.
+You can manually decide whether to use GPU/ANE or not. **By selecting ANE does not guarantee the model to run on ANE.** To learn more about ANE, please go to [hollance/neural-engine](https://github.com/hollance/neural-engine#table-of-contents). As of writing (2020-10), all layers of SRCNN runs on ANE except for the last deconvolution layer of upscaling models.
 
-## CPU Only
+## [Batch Size](https://stats.stackexchange.com/questions/153531/what-is-batch-size-in-neural-network)
 
-There are reports that Core ML produces weird results on A12/A12X Bionic chips, see [#8][4] for more information. This option is a workaround for such issue.
+Larger batch size means larger RAM usage. On devices with ANE, increasing batch size can significantly increase processing speed.
 
 [1]: https://developer.apple.com/documentation/metalperformanceshaders
 [2]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/singlebuffer.svg
