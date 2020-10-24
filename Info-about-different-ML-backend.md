@@ -5,7 +5,7 @@ If your device contains ANE, use Core ML if you cannot see the difference of out
 
 ## [MPSCNN](https://developer.apple.com/documentation/metalperformanceshaders/convolutional_neural_network_kernels)
 
-MPSCNN runs purely on GPU. In this app it uses FP32 to store intermediate results. Output images are identical to [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe).
+MPSCNN runs purely on GPU. In this app it uses FP32 to store intermediate results. Output images are identical to [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe). Additionally, it also supports 16 bit images as input and output. (**DO NOT ENABLE 16 BIT UNTIL YOU KNOW YOU NEED IT!!!!!**)
 
 ### Crop Size
 
@@ -58,4 +58,4 @@ Larger batch size means larger RAM usage. On devices with ANE, increasing batch 
 [1]: https://developer.apple.com/documentation/metalperformanceshaders
 [2]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/singlebuffer.svg
 [3]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/doublebuffer.svg
-[4]: https://github.com/imxieyi/waifu2x-ios/issues/8
+[4]: https://developer.apple.com/documentation/coreml
