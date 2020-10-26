@@ -49,7 +49,7 @@ Core ML automatically decides which device to run neural networks on. It always 
 
 ### Engine
 
-You can manually decide whether to use GPU/ANE or not. **By selecting ANE does not guarantee the model to run on ANE.** To learn more about ANE, please go to [hollance/neural-engine](https://github.com/hollance/neural-engine#table-of-contents). As of writing (2020-10), all layers of SRCNN runs on ANE except for the last deconvolution layer of upscaling models.
+You can manually decide whether to use GPU/ANE or not. **By selecting ANE does not guarantee the model to run on ANE.** To learn more about ANE, please go to [hollance/neural-engine](https://github.com/hollance/neural-engine#table-of-contents). As of writing (2020-10), all layers of SRCNN run on ANE except for the last deconvolution layer of upscaling models.
 
 ## [Batch Size](https://stats.stackexchange.com/questions/153531/what-is-batch-size-in-neural-network)
 
