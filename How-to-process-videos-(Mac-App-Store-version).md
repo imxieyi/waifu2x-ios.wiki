@@ -1,5 +1,5 @@
 # Overview
-The macOS version (App Store) supports video processing via command line (upcoming feature). Input video is provided through [STDIN](https://en.wikipedia.org/wiki/Standard_streams). Result video is written to STDOUT.
+The macOS version (App Store) supports video processing via command line. Input video is provided through [STDIN](https://en.wikipedia.org/wiki/Standard_streams). Result video is written to STDOUT.
 
 To learn about general usage of the command line, please go to [this page](https://github.com/imxieyi/waifu2x-ios/wiki/Usage-for-Command-Line-(CLI)-on-macOS-Version).
 
