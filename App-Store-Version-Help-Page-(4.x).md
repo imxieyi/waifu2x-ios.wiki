@@ -20,9 +20,12 @@ Generally it is the same as iOS version. There are a few modifications:
 - macOS version supports command line interface (CLI).
 - macOS version is a paid app without additional in app purchases.
 
+## About iOS Version on M1 Macs
+iOS version is available alongside Mac Catalyst version on the Mac App Store. They are mostly the same. You can use paid models without paying again if you already own them on iOS. Major differences include:
+- CLI support including video processing is not possible with iOS version. It crashes immediately if you attempt to run the App executable binary directly.
+- Mac Catalyst version will write output images directly to user-selected directory. iOS version will put them in a temp directory first, wasting some time and disk I/O.
+- iOS version supports adding images from the album. However, it will be disabled any time if it turns out that it does not provide original version of images like it does on Mac Catalyst.
+iOS version has not been fully tested on M1 Macs yet. Please consider sending a feedback report or creating an issue if you encounter any problems.
+
 ## Report Issues
 SwiftUI is a new framework, thus it is not as stable as UIKit. So there are a lot more issues on older iOS versions. I have already tried my best to workaround most of them. **Please report issues only if it is reproducible on the latest iOS version.** Use built-in email or GitHub issues to report problems. App Store comments cannot be replied efficiently and I won't check it frequently.
-
-## Known Issues in SwiftUI
-- Sometimes the image cell will disappear on iPad. This will happen more frequently on iOS 13.2-13.3. If this happens, please rotate the screen and the image should appear again.
-- Sometimes the height of some rows will be wrong, resulting in cell overlap. On iPad this can also be solved by rotating screen. On iPhone there is currently no solution, but it won't happen as frequent as iPad.
