@@ -25,6 +25,7 @@ iOS version is available alongside Mac Catalyst version on the Mac App Store. Th
 - CLI support including video processing is not possible with iOS version. It crashes immediately if you attempt to run the App executable binary directly.
 - Mac Catalyst version will write output images directly to user-selected directory. iOS version will put them in a temp directory first, wasting some time and disk I/O.
 - iOS version supports adding images from the album. However, it will be disabled any time if it turns out that it does not provide original version of images like it does on Mac Catalyst.
+
 iOS version has not been fully tested on M1 Macs yet. Please consider sending a feedback report or creating an issue if you encounter any problems.
 
 ## Report Issues
