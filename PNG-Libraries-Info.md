@@ -17,5 +17,18 @@ It also supports many already-supported features in the system encoder:
 - 16-bit color support.
 - Color space support. Non-sRGB color spaces are preserved.
 
-It also has a major disadvantage over the system encoder, which is not an issue in most cases:
+It also has some major disadvantages over the system encoder, which are not an issue in most cases:
 - Increase CPU usage during processing. This means the device will heat up faster.
+- If the image is processed too quickly, the progress will be slowed down by encoding. If this happens (most likely with Neural Engine), try to enable `fastest` compression option if you do not mind losing compressing ratio.
+
+## Compression options
+To understand the following content, please take a quick look at [this documentation](http://www.libpng.org/pub/png/book/chapter09.html) first. Most of the time you don't need to change this.
+
+### default
+- zlib level 4, all filters enabled
+
+### fastest
+- zlib level 3, all filters disabled
+
+### best
+- zlib level 6, all filters enabled
