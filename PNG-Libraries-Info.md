@@ -10,6 +10,7 @@ To resolve these issues in the system PNG encoder, [libpng](http://www.libpng.or
 - Encode image while processing, saving encoding time after processing.
 - Encode only a fraction of the image at a time. There is no longer a need to store the full image buffer in memory, which means you can process images much larger than the device memory can hold.
 - Write output file data directly to the file. Encoded PNG data no longer needs to be stored in memory as well.
+- No large spikes of memory usage at encoding stage. Memory usage is more predictable.
 - Option to use a higher compression level as well as [filter](http://www.libpng.org/pub/png/spec/1.2/PNG-Filters.html), resulting in smaller file size than the system encoder.
 - Ability to write image orientation to Exif data. This is disabled for now because it is a fairly new specification. Most programs including Photoshop and GIMP (as of Mar 2021) cannot read it.
 
