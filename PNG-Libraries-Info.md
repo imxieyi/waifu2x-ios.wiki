@@ -20,7 +20,7 @@ It also supports many already-supported features in the system encoder:
 
 It also has some major disadvantages over the system encoder, which are not an issue in most cases:
 - Increase CPU usage during processing. This means the device will heat up faster.
-- If the image is processed too quickly, the progress will be slowed down by encoding. If this happens (most likely with Neural Engine), try to enable `fastest` compression option if you do not mind losing compressing ratio.
+- If the image is processed faster than it is encoded, the progress will be slowed down by encoding. If this happens (most likely with Neural Engine or 16-bit color depth), try to enable `fastest` compression option if you do not mind losing compressing ratio.
 
 ## Compression options
 To understand the following content, please take a quick look at [this documentation](http://www.libpng.org/pub/png/book/chapter09.html) first. Most of the time you don't need to change this.
