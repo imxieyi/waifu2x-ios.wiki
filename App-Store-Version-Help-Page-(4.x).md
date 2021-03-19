@@ -8,7 +8,6 @@ Thanks for downloading / updating waifu2x 4.x from App Store!
 - If it shows error when you save a very large image (for example 15000x15000) to the album, it is because iOS photo album is not capable of handling such large image. You should save it to a file instead.
 - It is not recommended to continue if the app warns you about insufficient memory. This will happen if the device does not have enough RAM to hold the temporary buffer for output image. The app will very likely crash if you choose to proceed.
 - It is not recommended to delete the original image after processing. Models and algorithms keep improving over the time. By deleting the original image the chance of further improving the result in the future is lost.
-- If you choose HEIF as output format and set quality to 100, it is actually lossless compression. It can save a lot of space compared to PNG without losing quality. It has the cost of worse compatibility on non-Apple devices though.
 
 ## About Network Usage
 This app does not need network access to work. However, it uses [Google Firebase](https://firebase.google.com/) to collect anonymous analytics data and crash logs (no image data is collected). It also needs network to download remote configuration to change app behaviors on the fly.
