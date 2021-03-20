@@ -28,8 +28,8 @@ To understand the following content, please take a quick look at [this documenta
 ### default
 - zlib level 4, all filters enabled
 
-### fastest
+### faster
 - zlib level 3, all filters disabled
 
-### best
+### better
 - zlib level 6, all filters enabled
