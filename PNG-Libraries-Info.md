@@ -1,5 +1,5 @@
 # system
-Built-in PNG encoder on iOS/macOS. It has the following major shortcomings:
+Built-in PNG encoder on iOS/macOS. It has the following major drawbacks:
 - Image must be fully processed before encoding, which requires extra time and memory usage after processing. The amount of memory needed is not predictable, which results in a lot of crashes during `Generating image` stage.
 - Image data must be provided in full memory buffer. If the output image does not fit into memory, there is no luck processing it.
 
