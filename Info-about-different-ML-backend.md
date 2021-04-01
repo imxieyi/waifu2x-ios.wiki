@@ -5,7 +5,7 @@ If your device contains ANE, use Core ML if you cannot see the difference of out
 
 ## [MPSCNN](https://developer.apple.com/documentation/metalperformanceshaders/convolutional_neural_network_kernels)
 
-MPSCNN runs purely on GPU. In this app it uses FP32 to store intermediate results. Output images are identical to [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe). Additionally, it supports 16 bit images as input and output. (**DO NOT ENABLE 16 BIT UNTIL YOU KNOW YOU NEED IT!!!!!**)
+MPSCNN runs purely on GPU. In this app it uses FP32 to store intermediate results. Output images are identical to [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe).
 
 ### Crop Size
 
