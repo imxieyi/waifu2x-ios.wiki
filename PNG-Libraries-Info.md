@@ -8,7 +8,7 @@ The main reason iOS/macOS does not provide a better PNG encoder interface is tha
 # libpng
 To resolve these issues in the system PNG encoder, [libpng](http://www.libpng.org/pub/png/libpng.html) was added since 4.3.3. A brand-new streamlined PNG encoder was built on this library. It has become the default PNG encoder. It has many advantages over the system encoder:
 - Encode image while processing, saving encoding time after processing.
-- Encode only a fraction of the image at a time. There is no longer a need to store the full image buffer in memory, which means you can process images much larger than the device memory can hold.
+- Encode only a fraction of the image at a time. There is no longer a need to store the full image buffer in memory, which means you can process images much larger than the device memory can hold. For example, you can save images with 3GB pixel data with less than 1GB available memory, which requires at least 4GB memory with the system encoder.
 - Write output file data directly to the file. Encoded PNG data no longer needs to be stored in memory as well.
 - No large spikes of memory usage at encoding stage. Memory usage is more predictable.
 - Option to use a higher compression level as well as [filter](http://www.libpng.org/pub/png/spec/1.2/PNG-Filters.html), resulting in smaller file size than the system encoder.
