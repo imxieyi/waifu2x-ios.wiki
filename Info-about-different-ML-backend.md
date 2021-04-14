@@ -58,9 +58,9 @@ Larger batch size means larger RAM usage. On devices with ANE, increasing batch 
 ## Quality Comparison
 |Backend & Engine|PSNR(dB)|
 |---|---|
-|iPhone 11 CoreML ANE|40.275|
+|iPhone 11 Core ML ANE|40.275|
 |iPhone 11 MPSCNN GPU|40.360|
-|M1 Mac CoreML ANE|40.350|
+|M1 Mac Core ML ANE|40.350|
 |M1 Mac MPSCNN GPU|40.360|
 
 PSNR: Higher means better.
