@@ -22,6 +22,9 @@ It also has some major disadvantages over the system encoder, which are not an i
 - Increase CPU usage during processing. This means the device will heat up faster.
 - If the image is processed faster than it is encoded, the progress will be slowed down by encoding. If this happens (most likely with Neural Engine or 16-bit color depth), try to enable `fastest` compression option if you do not mind losing compressing ratio.
 
+## How is this effective?
+No-crash users ratio increased from 99.5% to 99.9%.
+
 ## Compression options
 To understand the following content, please take a quick look at [this documentation](http://www.libpng.org/pub/png/book/chapter09.html) first. Most of the time you don't need to change this.
 
