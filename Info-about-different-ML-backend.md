@@ -55,6 +55,17 @@ You can manually decide whether to use GPU/ANE or not. **By selecting ANE does n
 
 Larger batch size means larger RAM usage. On devices with ANE, increasing batch size can significantly increase processing speed.
 
+## Quality Comparison
+|Backend & Engine|PSNR(dB)|
+|---|---|
+|iPhone 11 CoreML ANE|40.275|
+|iPhone 11 MPSCNN GPU|40.360|
+|M1 Mac CoreML ANE|40.350|
+|M1 Mac MPSCNN GPU|40.360|
+
+PSNR: Higher means better.
+Compared on 213 anime-style illustrations. Scaled to 2x. Downsampling method is PIL.Image.ANTIALIAS.
+
 [1]: https://developer.apple.com/documentation/metalperformanceshaders
 [2]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/singlebuffer.svg
 [3]: https://raw.githubusercontent.com/imxieyi/waifu2x-ios/master/assets/doublebuffer.svg
