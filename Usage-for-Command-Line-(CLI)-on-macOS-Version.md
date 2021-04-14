@@ -47,6 +47,6 @@ After the permission is granted successfully, it will show a notice:
 
 You can then use the command line normally.
 
-# Additional Notice
-1. Due to sandbox the working directory will not be respected. You need to use absolute path.
-2. Advanced settings (double buffer, crop size, etc.) will be loaded from Preferences. You can configure in the GUI.
+# Additional Notes
+1. Due to sandbox the working directory will not be respected. You have to use absolute path.
+2. Advanced settings (color depth, ANE, etc.) will be loaded from Preferences. You can configure in the GUI.
