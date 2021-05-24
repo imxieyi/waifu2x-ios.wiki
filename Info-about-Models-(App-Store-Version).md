@@ -1,4 +1,6 @@
 # Quality Benchmarks
+- All values in the following tables stand for average [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) among 229 anime-style illustrations, calculated on RGB channels. Higher means the image is closer to the original (ground truth).
+- Test images are scaled to 2x.
 
 ## Comparison with [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/releases)
 
@@ -8,7 +10,7 @@
 |PSNR (MPSCNN)|39.793|41.408|
 |PSNR (waifu2x-caffe)|39.812|41.418|
 
-*Averaged on 229 anime-style illustrations, scaled to 2x. Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#PIL.Image.LANCZOS).
+Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#PIL.Image.LANCZOS).
 
 ## Different Downsampling Methods
 
@@ -24,13 +26,7 @@
 
 *PS stands for [Photoshop resampling methods](https://helpx.adobe.com/photoshop/using/resizing-image.html). Other methods are from [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#concept-filters).
 
-**Averaged on 229 anime-style illustrations, scaled to 2x. Models are run on macOS version of waifu2x-ios.
-
-***Note that different models used in this app were trained with different downsampling methods. Actual performance will vary between different images.
-
-**[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio):** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
-
-In the above benchmarks PSNR is calculated on all channels (RGB).
+**Note that different models used in this app were trained with different downsampling methods. Actual performance will vary between different images.
 
 # Introduction
 ## SRCNN
