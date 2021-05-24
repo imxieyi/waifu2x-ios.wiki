@@ -4,29 +4,29 @@
 
 ||SRCNN|CUnet|
 |---|---|---|
-|PSNR (Core ML)|39.205|N/A|
-|PSNR (MPSCNN)|39.446|41.154|
-|PSNR (waifu2x-caffe)|39.637|41.152|
+|PSNR (Core ML)|39.641|N/A|
+|PSNR (MPSCNN)|39.793|41.408|
+|PSNR (waifu2x-caffe)|39.812|41.418|
 
-*Averaged on 91 anime-style illustrations, scaled to 2x. Downsampling method is [PIL.Image.ANTIALIAS](https://pillow.readthedocs.io/en/3.0.0/reference/Image.html#PIL.Image.Image.resize).
+*Averaged on 229 anime-style illustrations, scaled to 2x. Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#PIL.Image.LANCZOS).
 
-## Different Downsampling Filters
+## Different Downsampling Methods
 
-|Filter|Bicubic|SRCNN|CUnet|
-|---|---|---|---|
-|Box|34.968|40.294|41.745|
-|Catrom|34.654|39.843|42.325|
-|Lanczos|35.288|39.815|41.833|
-|Sinc|35.150|40.137|42.279|
-|PIL.Image.ANTIALIAS|34.404|40.242|42.004|
-|PIL.Image.BILINEAR|32.881|35.879|36.662|
-|PIL.Image.BICUBIC|34.738|40.311|42.681|
-|[OpenCV LINEAR](https://docs.opencv.org/2.4/modules/imgproc/doc/geometric_transformations.html?highlight=resize#resize)|34.991|40.555|42.006|
-|OpenCV CUBIC|35.959|35.851|36.136|
+|Filter|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|
+|---|---|---|---|---|
+|Bicubic|35.084|39.641|39.847|42.063|
+|Bilinear|33.076|35.279|35.370|36.064|
+|Box|35.297|39.981|39.988|41.375|
+|Hamming|34.702|39.328|39.512|40.511|
+|Lanczos|35.677|39.641|39.793|41.408|
+|PS Bicubic Sharper*|33.694|34.463|34.462|34.845|
+|PS Bicubic Smoother|35.377|39.862|40.031|41.609|
 
-*Averaged on 213 anime-style illustrations, scaled to 2x. Models are run on macOS version of waifu2x-ios with MPSCNN backend.
+*PS stands for [Photoshop resampling methods](https://helpx.adobe.com/photoshop/using/resizing-image.html). Other methods are from [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#concept-filters).
 
-*Note that different models used in this app were trained with different downsampling filters. Actual performance will vary between different images.
+**Averaged on 229 anime-style illustrations, scaled to 2x. Models are run on macOS version of waifu2x-ios.
+
+***Note that different models used in this app were trained with different downsampling methods. Actual performance will vary between different images.
 
 **[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio):** Peak Signal-to-Noise Ratio, higher means the image is closer to the original (ground truth).
 
