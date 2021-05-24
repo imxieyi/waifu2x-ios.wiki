@@ -12,7 +12,7 @@
 
 ## Different Downsampling Methods
 
-|Filter|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|
+|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|
 |---|---|---|---|---|
 |Bicubic|35.084|39.641|39.847|42.063|
 |Bilinear|33.076|35.279|35.370|36.064|
