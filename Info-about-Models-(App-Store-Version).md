@@ -47,6 +47,10 @@ Based on [this project](https://github.com/zhaohengyuan1/PAN). Highly efficient 
 
 In this app models were trained on 22,272 anime-style noise-free images. It's slightly faster than CUnet on GPU. But it's significantly faster than CUnet while running on ANE. The quality is better than CUnet except for bilinear, which neither CUnet nor PAN was trained on.
 
+By default models are forced to run with FP32 precision, which only supports GPU. By enabling "fast mode" the precision will be FP16 and ANE will be used if available. Under "fast mode" there will be very slight artifact, which is normally unnoticeable until you really calculate difference from FP32 output and bump contrast all the way up.
+
+Due to a bug in [ML Programs](https://coremltools.readme.io/docs/ml-programs) even if you disable "fast mode" 16-bit output will only have 11 bits precision.
+
 # FAQ
 **Why does CUnet require purchase?**
 
