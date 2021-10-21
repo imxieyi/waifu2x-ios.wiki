@@ -1,12 +1,13 @@
 # Quality Benchmarks
 - All values in the following tables stand for average [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) among 229 anime-style illustrations, calculated on RGB channels. Higher means the image is closer to the original (ground truth).
+- Core ML results below are only applicable on iOS 15+/macOS 12+. Older iOS/macOS versions produce worse results.
 - Test images are scaled to 2x.
 
 ## Comparison with [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe/releases)
 
 ||SRCNN|CUnet|
 |---|---|---|
-|PSNR (Core ML)|39.641|N/A|
+|PSNR (Core ML)|39.744|N/A|
 |PSNR (MPSCNN)|39.793|41.408|
 |PSNR (waifu2x-caffe)|39.812|41.418|
 
@@ -14,15 +15,15 @@ Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stab
 
 ## Different Downsampling Methods
 
-|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|
-|---|---|---|---|---|
-|Bicubic|35.084|39.641|39.847|42.063|
-|Bilinear|33.076|35.279|35.370|36.064|
-|Box|35.297|39.981|39.988|41.375|
-|Hamming|34.702|39.328|39.512|40.511|
-|Lanczos|35.677|39.641|39.793|41.408|
-|PS Bicubic Sharper*|33.694|34.463|34.462|34.845|
-|PS Bicubic Smoother|35.377|39.862|40.031|41.609|
+|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|PAN (GPU)|PAN (M1 ANE)|PAN (A13 ANE)|
+|---|---|---|---|---|---|---|---|
+|Bicubic|35.084|39.744|39.847|42.063|43.055|43.047|43.036|
+|Bilinear|33.076|35.325|35.370|36.064|35.976|35.988|35.980|
+|Box|35.297|39.981|39.988|41.375|42.204|42.167|42.194|
+|Hamming|34.702|39.328|39.512|40.511|40.916|40.946|40.925|
+|Lanczos|35.677|39.641|39.793|41.408|43.231|43.223|43.215|
+|PS Bicubic Sharper*|33.694|34.463|34.462|34.845|35.398|35.387|35.397|
+|PS Bicubic Smoother|35.377|39.862|40.031|41.609|42.156|42.127|42.138|
 
 *PS stands for [Photoshop resampling methods](https://helpx.adobe.com/photoshop/using/resizing-image.html). Other methods are from [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#concept-filters).
 
@@ -40,6 +41,11 @@ Source code for Core ML version is in this repository. For MPSCNN version please
 Produces slightly better details than SRCNN. Consumes significantly more time and memory.
 
 In this App only MPSCNN is available.
+
+## PAN
+Based on [this project](https://github.com/zhaohengyuan1/PAN). Highly efficient on mobile devices.
+
+In this app models were trained on 22,272 anime-style noise-free images. It's slightly faster than CUnet on GPU. But it's significantly faster than CUnet while running on ANE. The quality is better than CUnet except for bilinear, which neither CUnet nor PAN was trained on.
 
 # FAQ
 **Why does CUnet require purchase?**
