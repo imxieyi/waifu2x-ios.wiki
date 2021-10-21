@@ -19,11 +19,11 @@ Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stab
 |---|---|---|---|---|---|---|---|
 |Bicubic|35.084|39.744|39.847|42.063|43.055|43.047|43.036|
 |Bilinear|33.076|35.325|35.370|36.064|35.976|35.988|35.980|
-|Box|35.297|39.981|39.988|41.375|42.204|42.167|42.194|
-|Hamming|34.702|39.328|39.512|40.511|40.916|40.946|40.925|
-|Lanczos|35.677|39.641|39.793|41.408|43.231|43.223|43.215|
-|PS Bicubic Sharper*|33.694|34.463|34.462|34.845|35.398|35.387|35.397|
-|PS Bicubic Smoother|35.377|39.862|40.031|41.609|42.156|42.127|42.138|
+|Box|35.297|39.916|39.988|41.375|42.204|42.167|42.194|
+|Hamming|34.702|39.417|39.512|40.511|40.916|40.946|40.925|
+|Lanczos|35.677|39.700|39.793|41.408|43.231|43.223|43.215|
+|PS Bicubic Sharper*|33.694|34.441|34.462|34.845|35.398|35.387|35.397|
+|PS Bicubic Smoother|35.377|39.933|40.031|41.609|42.156|42.127|42.138|
 
 *PS stands for [Photoshop resampling methods](https://helpx.adobe.com/photoshop/using/resizing-image.html). Other methods are from [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#concept-filters).
 
