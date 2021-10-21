@@ -15,7 +15,7 @@ Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stab
 
 ## Different Downsampling Methods
 
-|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|PAN (GPU)|PAN (M1 ANE)|PAN (A13 ANE)|
+|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|PAN|PAN (fast)|PAN (fast)|
 |---|---|---|---|---|---|---|---|
 |Bicubic|35.084|39.744|39.847|42.063|43.055|43.047|43.036|
 |Bilinear|33.076|35.325|35.370|36.064|35.976|35.988|35.980|
