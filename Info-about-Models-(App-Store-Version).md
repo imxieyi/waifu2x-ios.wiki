@@ -15,7 +15,7 @@ Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stab
 
 ## Different Downsampling Methods
 
-|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|PAN|PAN (M1 fast)|PAN (A13 fast)|
+|Method|Lanczos|SRCNN (Core ML)|SRCNN (MPSCNN)|CUnet|PAN (HQ)|PAN (M1 fast)|PAN (A13 fast)|
 |---|---|---|---|---|---|---|---|
 |Bicubic|35.084|39.744|39.847|42.063|43.055|43.047|43.036|
 |Bilinear|33.076|35.325|35.370|36.064|35.976|35.988|35.980|
@@ -28,6 +28,8 @@ Downsampling method is Lanczos in [Pillow](https://pillow.readthedocs.io/en/stab
 *PS stands for [Photoshop resampling methods](https://helpx.adobe.com/photoshop/using/resizing-image.html). Other methods are from [Pillow](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#concept-filters).
 
 **Note that different models used in this app were trained with different downsampling methods. Actual performance will vary between different images.
+
+***PAN HQ stands for `high quality` mode which is the default mode on version `5.0-5.0.1`. Version `5.0.2+` uses `fast mode` by default.
 
 # Introduction
 ## SRCNN
