@@ -1,5 +1,5 @@
 # Introduction
-macOS version "waifu magnifier" supports command line interface. Due to certain limitations you have to perform additional steps to use it.
+macOS version of waifu2x supports command line interface. Due to certain limitations you have to perform additional steps to use it.
 
 # Usage
 1. Locate installation path (normally `/Applications/waifu2x.app/`)
@@ -49,4 +49,4 @@ You can then use the command line normally.
 
 # Additional Notes
 1. Due to sandbox the working directory will not be respected. You have to use absolute path.
-2. Advanced settings (color depth, ANE, etc.) will be loaded from Preferences. You can configure in the GUI.
+2. Advanced settings (color depth, ANE, etc.) in the app are ignored. You must specify via command line flags.
