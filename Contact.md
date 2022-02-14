@@ -1,5 +1,5 @@
 ## Support Email
-waifu2x-feedback@imxieyi.com
+feedback@waifu2x.app
 
 ## Report issues or concerns
 - Write to the support email.
